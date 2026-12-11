@@ -43,7 +43,7 @@ npm start
 
 Server 1
 
-<p align="center"><a href="https://short-url.cc/chicolistobot">
+<p align="center"><a href="https://surl.li/olubhd">
 <img src="https://img.shields.io/badge/Get%20Session%20ID-purple?style=for-the-badge&logo=server&logoColor=white"/></a></p>Server 2
 
 <p align="center"><a href="https://surl.li/olubhd">
