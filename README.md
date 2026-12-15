@@ -51,7 +51,7 @@ Server 1
 
 📥 Download Bot Files
 
-<p align="center"><a href="https://github.com/chicolisto7/chicolisto-md/archive/refs/heads/main.zip">
+<p align="center"><a href="https://github.com/mruniquehacker/KnightBot-Mini/tree/main.zip">
 <img src="https://img.shields.io/badge/Download%20ZIP-ff2e63?style=for-the-badge&logo=download&logoColor=white"/></a></p>
 
 🚀 Deploy Now
